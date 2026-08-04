@@ -1,32 +1,24 @@
 class Solution {
 
-    public ListNode reverseList(ListNode head) {
-        //iterative method
-        ListNode curr = head;
-        ListNode prev = null;
-        ListNode nxt = head; //  head/null-we can write both
-        while(curr!=null){
-            nxt = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = nxt;
-        }
-        return prev;
-    }
-
     public boolean isPalindrome(ListNode head) {
-        ListNode slow = head;
-        ListNode fast = head;
-        while(fast!=null && fast.next!=null){
-            slow=slow.next;
-            fast=fast.next.next;
+        Stack<ListNode> reverse = new Stack<ListNode>();
+        ListNode dummy = head;
+        
+        while(dummy!=null)
+        {
+            reverse.push(dummy);
+            dummy = dummy.next;
         }
-        ListNode j = reverseList(slow);
-        ListNode i = head;
-        while(j!=null){
-            if(i.val!=j.val) return false;
-            i=i.next;
-            j=j.next;
+
+        //match the list with its reverse stored in the stack
+        while(head!=null && !reverse.isEmpty())
+        {
+            if(reverse.pop().val != head.val)
+            return false;
+            else
+            {
+                head = head.next;
+            }
         }
         return true;
     }
