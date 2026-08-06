@@ -8,6 +8,7 @@ class Solution {
             if(set.contains(rev))
             {
                 count++;
+                set.remove(rev);
             }
             else
             {
