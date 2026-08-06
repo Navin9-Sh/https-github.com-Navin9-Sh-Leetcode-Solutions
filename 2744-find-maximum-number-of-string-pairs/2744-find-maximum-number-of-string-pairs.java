@@ -8,7 +8,7 @@ class Solution {
             if(set.contains(rev))
             {
                 count++;
-                set.remove(rev);
+                set.remove(rev); //this is not required but in this problem but if in case if question was "You are given a 0-indexed array words consisting of "indistinct" strings."
             }
             else
             {
