@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0394-decode-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -86,10 +87,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Counting
 |  |
 | ------- |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
