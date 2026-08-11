@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0002-add-two-numbers) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## String
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0946-validate-stack-sequences) |
 | [1207-unique-number-of-occurrences](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [1207-unique-number-of-occurrences](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -105,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Sorting
 |  |
