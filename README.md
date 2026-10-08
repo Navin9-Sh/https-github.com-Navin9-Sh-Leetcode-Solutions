@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0086-partition-list](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0086-partition-list) |
+| [0088-merge-sorted-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 ## Stack
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0946-validate-stack-sequences](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0946-validate-stack-sequences) |
 | [1207-unique-number-of-occurrences](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
