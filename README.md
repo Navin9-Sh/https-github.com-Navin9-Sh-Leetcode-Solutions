@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Navin9-Sh/https-github.com-Navin9-Sh-Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Sliding Window
 |  |
 | ------- |
